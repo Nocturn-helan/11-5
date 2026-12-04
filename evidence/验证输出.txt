@@ -1,0 +1,15 @@
+﻿=== dart analyze ===
+Analyzing app_skeleton...
+No issues found!
+
+=== flutter test ===
+00:00 +0: loading C:/Users/lr7768/Desktop/APP NEW/实训作业7/app_skeleton/test/widget_test.dart
+00:00 +0: 首页渲染四个画种入口
+00:01 +1: 点击水彩进入作品列表页并看到该画种作品
+00:01 +2: All tests passed!
+
+=== flutter build web --release ===
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 1472 bytes (99.4% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 10040 bytes (99.4% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib\main.dart for the Web...                             63.6s
+√ Built build\web
